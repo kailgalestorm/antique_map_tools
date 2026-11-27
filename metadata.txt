@@ -1,0 +1,17 @@
+[general]
+name=Antique Map Tools
+qgisMinimumVersion=3.22
+description=Digitize hand-drawn, antique and fantasy maps. Scale Bar Placer sizes a scanned map from its drawn scale bar and moves it around the globe in its own map-centred projection, so the scale stays true wherever it goes.
+about=Drawn maps often have no control points, only a scale bar. Scale Bar Placer: click the two ends of the scale bar and type its length (km, miles, leagues...). The map is given an azimuthal equidistant (or stereographic, equal-area, transverse Mercator) projection centred on a latitude/longitude you choose, written as a small .placed.vrt beside the image (the image itself is untouched). Moving or rotating the map only changes that projection, so the scale bar still measures correctly with the Measure tool, and QGIS reprojects it realistically into any project CRS.
+version=0.1.1
+author=Michael Knapp
+email=
+tracker=
+repository=
+homepage=
+category=Raster
+icon=icon.svg
+experimental=True
+deprecated=False
+hasProcessingProvider=no
+tags=georeferencing,scale,antique,historical,fantasy,hand-drawn,projection,raster
