@@ -20,7 +20,6 @@ Gotcha: QGIS keeps a raster's file open and keeps serving the old georeferencing
 - Not in the package: `.git`, `dist`, `docs`, `tools`, `tests`, `CLAUDE.md`, `.gitignore`, `__pycache__`.
 - Files are UTF-8 without BOM. Commit with `git commit -F msgfile`. No remote.
 
-## Command Center
-Vault skills for this repo: `AIOS\Skills\qgis-plugin-dev.md` (build/test/deploy, QGIS gotchas) and `AIOS\Skills\triage-findings.md` (when Michael leaves hand-test findings in the hub). Background: `Wiki\Topics\Placing Drawn Maps on the Globe.md`.
-Project hub: `C:\Users\micha\OneDrive\Obs\Command Center\Projects\Antique Map Tools\Antique Map Tools.md` (status, plan, Map, session log).
-Read the hub at the start of a session. At the end, log the session there: follow `C:\Users\micha\OneDrive\Obs\Command Center\AIOS\Skills\session-log.md`.
+## Project tracking
+Tracked in the EMAI vault: `C:\Users\micha\OneDrive\Obs\EMAI_Starter_Vault\00 Human\30 Projects\Antique Map Tools.md` (plan and log); tasks in `00 Human\20 Tasks\` with `project: [[Antique Map Tools]]`. Follow the vault's `AGENTS.md`: log each session in the daily note's `## Activity` and the project's `## Log` with the vault's `Machine\Scripts\log\log.cjs`.
+The Command Center vault is deprecated: do not read from it or log there.
